@@ -142,3 +142,43 @@ footer {
         grid-column: span 1;
     }
 }
+
+
+fieldset {
+  border: 2px solid #448568;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+legend {
+  color: #27634c;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.form-control {
+  border: 1px solid #888;
+  border-radius: 4px;
+  padding: 0.6rem;
+}
+
+button {
+  background-color: #448568;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  padding: 0.7rem 1rem;
+}
+
+button:hover {
+  background-color: #27634c;
+}
+
+@media (max-width: 600px) {
+  .form-control,
+  button {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+  }
+}
