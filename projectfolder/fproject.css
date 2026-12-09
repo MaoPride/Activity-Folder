@@ -87,13 +87,24 @@ footer {
 .table tbody tr:nth-child(odd) {
     background-color:#F6E9D7 ;
 }
-/* Contact form */
-.india {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-    margin: 20px;
+
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+    .pattern {
+        width: 100%;
+        height: auto;
+    }
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+    .gallery figure {
+        width: 100%;
+    }
 }
  
     
